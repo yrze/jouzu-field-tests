@@ -1,6 +1,6 @@
-# Original test plan
+# Test criteria
 
-This is the specification written before the runs. [Round 2 results](round2/REPORT.md) distinguish executed checks from work still open.
+These are the pre-run targets. [The report](../REPORT.md) distinguishes completed checks from work still open.
 
 | Scenario | What we give the agent | What counts as a result |
 |---|---|---|

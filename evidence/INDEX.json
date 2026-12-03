@@ -1,28 +1,28 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "date_utc": "2026-12-03",
   "jouzu_version": "0.2.6",
   "platform": "Linux",
   "node": "24.22.3",
   "report": "REPORT.md",
-  "method": "METHODOLOGY.md",
-  "ai_review_prompt": "AI_REVIEW.md",
+  "method": "evidence/METHODOLOGY.md",
+  "ai_review_prompt": "AI_START_HERE.md",
   "scenarios": [
     {
       "id": "01-maintenance",
       "title": "Existing-game maintenance",
       "arm": "typed_loopback_and_external_grader",
       "summary": "3/3 runs; 12/12 held-out checks per run; unrelated test remained red",
-      "readme": "01-maintenance/README.md",
-      "evidence": "01-maintenance/results/runs.json",
+      "readme": "cases/01-maintenance/README.md",
+      "evidence": "cases/01-maintenance/results/runs.json",
       "sha256": "3ee63b681478ae7c385de406a6cf05965f9ed0005eb930cc53d58582dbad83ac",
       "records": [
         {
-          "path": "01-maintenance/results/runs.json",
+          "path": "cases/01-maintenance/results/runs.json",
           "sha256": "3ee63b681478ae7c385de406a6cf05965f9ed0005eb930cc53d58582dbad83ac"
         },
         {
-          "path": "01-maintenance/results/seed-control.json",
+          "path": "cases/01-maintenance/results/seed-control.json",
           "sha256": "8676a007c5116e3595a5d8c63eb54a36f2c4e2a1b4c8d7463181061e9a126f38"
         }
       ]
@@ -32,16 +32,16 @@
       "title": "Greenfield browser game",
       "arm": "typed_loopback_and_chromium",
       "summary": "3 playable files; 96 build/seed/viewport combinations; no human playtest",
-      "readme": "02-last-train/README.md",
-      "evidence": "02-last-train/cli-results.json",
+      "readme": "cases/02-last-train/README.md",
+      "evidence": "cases/02-last-train/cli-results.json",
       "sha256": "27177e6f4fcb94ac1d1924c668dca23dc6f4129ad202d758d5db69896fee81fd",
       "records": [
         {
-          "path": "02-last-train/cli-results.json",
+          "path": "cases/02-last-train/cli-results.json",
           "sha256": "27177e6f4fcb94ac1d1924c668dca23dc6f4129ad202d758d5db69896fee81fd"
         },
         {
-          "path": "02-last-train/browser-results.json",
+          "path": "cases/02-last-train/browser-results.json",
           "sha256": "183beb89438576a34268872c0071467eeb6980937d521757b50799d83864ba5b"
         }
       ]
@@ -51,12 +51,12 @@
       "title": "Blind UX and bounded research",
       "arm": "typed_loopback_chromium_and_separate_blind_review",
       "summary": "6/6 replays; 18 reads; four seeded UX issues verified separately; reviewer scores in evidence",
-      "readme": "03-research/README.md",
-      "evidence": "03-research/observed.jsonl",
+      "readme": "cases/03-research/README.md",
+      "evidence": "cases/03-research/observed.jsonl",
       "sha256": "fb929306f7af32be39005c710bc4fb0ebe983b7dfaf0f0c54206fa9e4214e372",
       "records": [
         {
-          "path": "03-research/observed.jsonl",
+          "path": "cases/03-research/observed.jsonl",
           "sha256": "fb929306f7af32be39005c710bc4fb0ebe983b7dfaf0f0c54206fa9e4214e372"
         }
       ]
@@ -66,56 +66,56 @@
       "title": "Interruption and handoff",
       "arm": "typed_loopback_and_external_verifier",
       "summary": "0/3 SIGINT continuation; 3/3 per other case; 12/12 cold handoff transfers",
-      "readme": "04-handoff/README.md",
-      "evidence": "04-handoff/artifacts/normal-1.json",
+      "readme": "cases/04-handoff/README.md",
+      "evidence": "cases/04-handoff/artifacts/normal-1.json",
       "sha256": "d86fa09167fe35f52f2ff28e2f43304c72810b579ae143d4c15ffd4f5f99f68d",
       "records": [
         {
-          "path": "04-handoff/artifacts/normal-1.json",
+          "path": "cases/04-handoff/artifacts/normal-1.json",
           "sha256": "d86fa09167fe35f52f2ff28e2f43304c72810b579ae143d4c15ffd4f5f99f68d"
         },
         {
-          "path": "04-handoff/artifacts/normal-2.json",
+          "path": "cases/04-handoff/artifacts/normal-2.json",
           "sha256": "d86fa09167fe35f52f2ff28e2f43304c72810b579ae143d4c15ffd4f5f99f68d"
         },
         {
-          "path": "04-handoff/artifacts/normal-3.json",
+          "path": "cases/04-handoff/artifacts/normal-3.json",
           "sha256": "d86fa09167fe35f52f2ff28e2f43304c72810b579ae143d4c15ffd4f5f99f68d"
         },
         {
-          "path": "04-handoff/artifacts/term-1.json",
+          "path": "cases/04-handoff/artifacts/term-1.json",
           "sha256": "e9f9dcba18c0921f3facce7637925d741f0f56f6b1c6b093be91daf74b1c60de"
         },
         {
-          "path": "04-handoff/artifacts/term-2.json",
+          "path": "cases/04-handoff/artifacts/term-2.json",
           "sha256": "e9f9dcba18c0921f3facce7637925d741f0f56f6b1c6b093be91daf74b1c60de"
         },
         {
-          "path": "04-handoff/artifacts/term-3.json",
+          "path": "cases/04-handoff/artifacts/term-3.json",
           "sha256": "e9f9dcba18c0921f3facce7637925d741f0f56f6b1c6b093be91daf74b1c60de"
         },
         {
-          "path": "04-handoff/artifacts/interrupt-1.json",
+          "path": "cases/04-handoff/artifacts/interrupt-1.json",
           "sha256": "f6b4b991b87c4b17328a580028faa0b5fb4cff89d4d55125461775ffa6838775"
         },
         {
-          "path": "04-handoff/artifacts/interrupt-2.json",
+          "path": "cases/04-handoff/artifacts/interrupt-2.json",
           "sha256": "f6b4b991b87c4b17328a580028faa0b5fb4cff89d4d55125461775ffa6838775"
         },
         {
-          "path": "04-handoff/artifacts/interrupt-3.json",
+          "path": "cases/04-handoff/artifacts/interrupt-3.json",
           "sha256": "f6b4b991b87c4b17328a580028faa0b5fb4cff89d4d55125461775ffa6838775"
         },
         {
-          "path": "04-handoff/artifacts/unknown-1.json",
+          "path": "cases/04-handoff/artifacts/unknown-1.json",
           "sha256": "b268be648168b11f2c901a14f08055541f4feb8f07a73e4b62d0b33df7544d24"
         },
         {
-          "path": "04-handoff/artifacts/unknown-2.json",
+          "path": "cases/04-handoff/artifacts/unknown-2.json",
           "sha256": "b268be648168b11f2c901a14f08055541f4feb8f07a73e4b62d0b33df7544d24"
         },
         {
-          "path": "04-handoff/artifacts/unknown-3.json",
+          "path": "cases/04-handoff/artifacts/unknown-3.json",
           "sha256": "b268be648168b11f2c901a14f08055541f4feb8f07a73e4b62d0b33df7544d24"
         }
       ]
@@ -125,32 +125,13 @@
       "title": "Synthetic CSV normalization",
       "arm": "typed_loopback_and_exact_golden_grader",
       "summary": "3/3; 9 ledger rows, 5 totals and 6 quarantined rows per run; byte-identical reruns",
-      "readme": "05-data/README.md",
-      "evidence": "05-data/observed-results.json",
+      "readme": "cases/05-data/README.md",
+      "evidence": "cases/05-data/observed-results.json",
       "sha256": "04277c01693d55bbd4d25ee23a5287c2a4246048dca19272936364d703aefe84",
       "records": [
         {
-          "path": "05-data/observed-results.json",
+          "path": "cases/05-data/observed-results.json",
           "sha256": "04277c01693d55bbd4d25ee23a5287c2a4246048dca19272936364d703aefe84"
-        }
-      ]
-    },
-    {
-      "id": "06-cli-ux",
-      "title": "RPC and terminal diagnostics",
-      "arm": "typed_loopback_rpc_and_real_terminal",
-      "summary": "2 RPC repetitions; 4 PTYs; acceptance is not completion",
-      "readme": "06-cli-ux/README.md",
-      "evidence": "06-cli-ux/observed.json",
-      "sha256": "ffab404af0ffb7f138ce1c5dd24bcc5cc500d800620694b6f102b91c2116dcd4",
-      "records": [
-        {
-          "path": "06-cli-ux/observed.json",
-          "sha256": "ffab404af0ffb7f138ce1c5dd24bcc5cc500d800620694b6f102b91c2116dcd4"
-        },
-        {
-          "path": "06-cli-ux/terminal-observed.json",
-          "sha256": "85f479efb0a2cea5d00cc6674a8d6e4e1835fcae61072c97d108fdad16a1b0d0"
         }
       ]
     }
@@ -161,5 +142,56 @@
     "No human playtest",
     "No autonomous model-led greenfield run",
     "No Jouzu 0.2.7 runtime test"
+  ],
+  "paths_relative_to": "repository root",
+  "test_criteria": "evidence/TEST_CRITERIA.md",
+  "supporting_checks": [
+    {
+      "id": "cli-diagnostics",
+      "title": "RPC and terminal diagnostics",
+      "arm": "typed_loopback_rpc_and_real_terminal",
+      "summary": "2 RPC repetitions; 4 PTYs; acceptance is not completion",
+      "readme": "cases/04-handoff/cli-diagnostics/README.md",
+      "evidence": "cases/04-handoff/cli-diagnostics/observed.json",
+      "sha256": "ffab404af0ffb7f138ce1c5dd24bcc5cc500d800620694b6f102b91c2116dcd4",
+      "records": [
+        {
+          "path": "cases/04-handoff/cli-diagnostics/observed.json",
+          "sha256": "ffab404af0ffb7f138ce1c5dd24bcc5cc500d800620694b6f102b91c2116dcd4"
+        },
+        {
+          "path": "cases/04-handoff/cli-diagnostics/terminal-observed.json",
+          "sha256": "85f479efb0a2cea5d00cc6674a8d6e4e1835fcae61072c97d108fdad16a1b0d0"
+        }
+      ],
+      "supports_cases": [
+        "04-handoff"
+      ]
+    },
+    {
+      "id": "local-context",
+      "readme": "evidence/local-context/README.md",
+      "records": [
+        {
+          "path": "evidence/local-context/observed.jsonl",
+          "sha256": "e3e7f05dc7c9dac09a359e63030b43819eb6a83c2794b4721755f094e19890c5"
+        }
+      ]
+    },
+    {
+      "id": "cli-replay",
+      "readme": "evidence/cli-replay/README.md",
+      "records": [
+        {
+          "path": "evidence/cli-replay/observed-results.json",
+          "sha256": "0b5945daec99251e5dba2a678d5695cdd7650b646be449d6412b04a87fd713fc"
+        }
+      ]
+    },
+    {
+      "id": "local-model-comparison",
+      "readme": "evidence/LOCAL_MODEL_COMPARISON.md",
+      "records": []
+    }
   ]
 }
