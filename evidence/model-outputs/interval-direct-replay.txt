@@ -1,0 +1,12 @@
+```javascript
+function overlap(a, b) {
+  if (a && b) {
+    const start = Math.max(a.start, b.start);
+    const end = Math.min(a.end, b.end);
+    if (start < end) {
+      return end - start;
+    }
+  }
+  return 0;
+}
+```

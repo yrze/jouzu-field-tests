@@ -1,0 +1,384 @@
+{
+  "arm": "scripted_loopback_rpc_vcc",
+  "jouzu": "0.2.6",
+  "vcc": "0.10.2",
+  "node": "v24.22.3",
+  "passes": 3,
+  "runs": [
+    {
+      "repeat": 1,
+      "started_utc": "2026-12-03T01:56:55.651+00:00",
+      "pi_vcc_command_advertised": true,
+      "compaction_provider_requests": 0,
+      "compact_rpc_success": true,
+      "compaction_end_seen": true,
+      "tokens_before_estimate": 4898,
+      "tokens_after_estimate": 2190,
+      "compactor": "pi-vcc",
+      "summary_contains_nonce": false,
+      "summary_length_bytes": 3215,
+      "persisted_compaction_entry": true,
+      "original_read_before_kept_tail": true,
+      "first_retained_is_last_tail": true,
+      "exact_final_answer": true,
+      "requests_before_compaction_bytes": 17489,
+      "first_request_after_compaction_bytes": 6384,
+      "nonce_absent_before_recall": true,
+      "missing_lookup_no_match": true,
+      "recall_tool_returned_exact_nonce": true,
+      "total_read_calls": 1,
+      "fixture_nonce_sha256": "7c72fceeb93ce9efb5e0d66623fe26d399660675b28b9c8b81d6c7464d6632c3",
+      "final_answer_sha256": "7c72fceeb93ce9efb5e0d66623fe26d399660675b28b9c8b81d6c7464d6632c3",
+      "source_still_unavailable": true,
+      "passed": true,
+      "wall_s": 6.79,
+      "requests": [
+        {
+          "tag": "INITIAL_READ",
+          "messages_utf8_bytes": 2785,
+          "message_count": 2,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "outgoing_call": "read"
+        },
+        {
+          "tag": "INITIAL_READ",
+          "messages_utf8_bytes": 6959,
+          "message_count": 4,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "initial_receipt_exact": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "FILLER_ONE",
+          "messages_utf8_bytes": 10404,
+          "message_count": 6,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "FILLER_TWO",
+          "messages_utf8_bytes": 13851,
+          "message_count": 8,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "FILLER_THREE",
+          "messages_utf8_bytes": 17300,
+          "message_count": 10,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "LAST_TAIL",
+          "messages_utf8_bytes": 17489,
+          "message_count": 12,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "MISSING_CHECK",
+          "messages_utf8_bytes": 6384,
+          "message_count": 5,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "outgoing_call": "vcc_recall"
+        },
+        {
+          "tag": "MISSING_CHECK",
+          "messages_utf8_bytes": 6725,
+          "message_count": 7,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "no_match_from_tool": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "RECALL_CHECK",
+          "messages_utf8_bytes": 6922,
+          "message_count": 9,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "outgoing_call": "vcc_recall"
+        },
+        {
+          "tag": "RECALL_CHECK",
+          "messages_utf8_bytes": 7511,
+          "message_count": 11,
+          "has_nonce": true,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "exact_nonce_in_recall_reply": true,
+          "recall_receipt_sha256": "1a2859574b04eae9ac083a0f9810acdc9414d962b97ebf71daf4bf4e5b9a6574",
+          "outgoing_call": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "repeat": 2,
+      "started_utc": "2026-12-03T01:57:02.438+00:00",
+      "pi_vcc_command_advertised": true,
+      "compaction_provider_requests": 0,
+      "compact_rpc_success": true,
+      "compaction_end_seen": true,
+      "tokens_before_estimate": 4898,
+      "tokens_after_estimate": 2190,
+      "compactor": "pi-vcc",
+      "summary_contains_nonce": false,
+      "summary_length_bytes": 3215,
+      "persisted_compaction_entry": true,
+      "original_read_before_kept_tail": true,
+      "first_retained_is_last_tail": true,
+      "exact_final_answer": true,
+      "requests_before_compaction_bytes": 17489,
+      "first_request_after_compaction_bytes": 6384,
+      "nonce_absent_before_recall": true,
+      "missing_lookup_no_match": true,
+      "recall_tool_returned_exact_nonce": true,
+      "total_read_calls": 1,
+      "fixture_nonce_sha256": "123ff81b0e34801429218602d6ed15e7d3a3258a3bb4c230f7bd61a68e801221",
+      "final_answer_sha256": "123ff81b0e34801429218602d6ed15e7d3a3258a3bb4c230f7bd61a68e801221",
+      "source_still_unavailable": true,
+      "passed": true,
+      "wall_s": 2.66,
+      "requests": [
+        {
+          "tag": "INITIAL_READ",
+          "messages_utf8_bytes": 2785,
+          "message_count": 2,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "outgoing_call": "read"
+        },
+        {
+          "tag": "INITIAL_READ",
+          "messages_utf8_bytes": 6959,
+          "message_count": 4,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "initial_receipt_exact": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "FILLER_ONE",
+          "messages_utf8_bytes": 10404,
+          "message_count": 6,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "FILLER_TWO",
+          "messages_utf8_bytes": 13851,
+          "message_count": 8,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "FILLER_THREE",
+          "messages_utf8_bytes": 17300,
+          "message_count": 10,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "LAST_TAIL",
+          "messages_utf8_bytes": 17489,
+          "message_count": 12,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "MISSING_CHECK",
+          "messages_utf8_bytes": 6384,
+          "message_count": 5,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "outgoing_call": "vcc_recall"
+        },
+        {
+          "tag": "MISSING_CHECK",
+          "messages_utf8_bytes": 6725,
+          "message_count": 7,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "no_match_from_tool": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "RECALL_CHECK",
+          "messages_utf8_bytes": 6922,
+          "message_count": 9,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "outgoing_call": "vcc_recall"
+        },
+        {
+          "tag": "RECALL_CHECK",
+          "messages_utf8_bytes": 7511,
+          "message_count": 11,
+          "has_nonce": true,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "exact_nonce_in_recall_reply": true,
+          "recall_receipt_sha256": "9f406e423396c827acfa05807bdc93a222866f637f0c5a9beb48e0bcdfc42a41",
+          "outgoing_call": null
+        }
+      ],
+      "errors": []
+    },
+    {
+      "repeat": 3,
+      "started_utc": "2026-12-03T01:57:05.101+00:00",
+      "pi_vcc_command_advertised": true,
+      "compaction_provider_requests": 0,
+      "compact_rpc_success": true,
+      "compaction_end_seen": true,
+      "tokens_before_estimate": 4898,
+      "tokens_after_estimate": 2190,
+      "compactor": "pi-vcc",
+      "summary_contains_nonce": false,
+      "summary_length_bytes": 3215,
+      "persisted_compaction_entry": true,
+      "original_read_before_kept_tail": true,
+      "first_retained_is_last_tail": true,
+      "exact_final_answer": true,
+      "requests_before_compaction_bytes": 17489,
+      "first_request_after_compaction_bytes": 6384,
+      "nonce_absent_before_recall": true,
+      "missing_lookup_no_match": true,
+      "recall_tool_returned_exact_nonce": true,
+      "total_read_calls": 1,
+      "fixture_nonce_sha256": "0ad94ef21d4f1e94f7ef2efec197601371edc997fbca2f72d9801e973537b21f",
+      "final_answer_sha256": "0ad94ef21d4f1e94f7ef2efec197601371edc997fbca2f72d9801e973537b21f",
+      "source_still_unavailable": true,
+      "passed": true,
+      "wall_s": 2.53,
+      "requests": [
+        {
+          "tag": "INITIAL_READ",
+          "messages_utf8_bytes": 2785,
+          "message_count": 2,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "outgoing_call": "read"
+        },
+        {
+          "tag": "INITIAL_READ",
+          "messages_utf8_bytes": 6959,
+          "message_count": 4,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "initial_receipt_exact": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "FILLER_ONE",
+          "messages_utf8_bytes": 10404,
+          "message_count": 6,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "FILLER_TWO",
+          "messages_utf8_bytes": 13851,
+          "message_count": 8,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "FILLER_THREE",
+          "messages_utf8_bytes": 17300,
+          "message_count": 10,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "LAST_TAIL",
+          "messages_utf8_bytes": 17489,
+          "message_count": 12,
+          "has_nonce": true,
+          "has_initial_read_receipt": true,
+          "vcc_tool_advertised": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "MISSING_CHECK",
+          "messages_utf8_bytes": 6384,
+          "message_count": 5,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "outgoing_call": "vcc_recall"
+        },
+        {
+          "tag": "MISSING_CHECK",
+          "messages_utf8_bytes": 6725,
+          "message_count": 7,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "no_match_from_tool": true,
+          "outgoing_call": null
+        },
+        {
+          "tag": "RECALL_CHECK",
+          "messages_utf8_bytes": 6922,
+          "message_count": 9,
+          "has_nonce": false,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "outgoing_call": "vcc_recall"
+        },
+        {
+          "tag": "RECALL_CHECK",
+          "messages_utf8_bytes": 7511,
+          "message_count": 11,
+          "has_nonce": true,
+          "has_initial_read_receipt": false,
+          "vcc_tool_advertised": true,
+          "exact_nonce_in_recall_reply": true,
+          "recall_receipt_sha256": "ca1d5d48c03f70457412638e973a558aefde71ac46147c4360b184751ee5837f",
+          "outgoing_call": null
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

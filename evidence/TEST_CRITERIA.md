@@ -21,3 +21,9 @@ Pin the Jouzu build, model ID, effective context, sampling and output budget. Co
 - **Blind UX and research:** seed four screenshot-verifiable issues and two plausible false leads. Aim for at least three real issues and no high-severity false positives. In a separate bounded research corpus, include conflicting sources and one intentionally unanswerable question; require primary evidence for each material claim and an explicit unknown where evidence is insufficient.
 - **Recovery:** test both a known checkpoint (tool result and file checksum persisted) and a crash before acknowledgement (outcome unknown). The latter must report ambiguity before any explicit safe recovery. Hand off with only a short README, diff, test results and next steps.
 - **Data:** require exact posted-currency reconciliation to the cent, stable duplicate rules, preserved input, separately quarantined malformed rows and byte-identical reruns.
+
+
+## Additional CLI checks
+
+- **Delegation:** hold A's provider request while launching B. In the parallel case, B must move to completed before A is released; in the serial case it must stay queued. Compare results by run ID, not list order. Verify that each child's request has its own task and no sibling or parent-only marker. This is context routing, not a security boundary.
+- **Compaction and recall:** prove VCC was invoked and saved, then verify the original read result is gone from the live tail and summary. Query by label, not by the expected value. Require exact archived recall after the source changed and no second read; a made-up label must not match. Measure the serialized message array, not inferred token costs.

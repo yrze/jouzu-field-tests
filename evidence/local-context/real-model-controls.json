@@ -1,0 +1,50 @@
+{
+  "jouzu": "0.2.6",
+  "source": "Recorded real local Qwen2.5-Coder-7B-Instruct, not the portable synthetic wire probe",
+  "output_limit_configured": 480,
+  "4k_jouzu": [
+    {
+      "arm": "jouzu",
+      "runtimeContext": 4096,
+      "wireCap": 1,
+      "stop": "maxTokens",
+      "count": 1,
+      "ms": 3789,
+      "repeat": 1
+    },
+    {
+      "arm": "jouzu",
+      "runtimeContext": 4096,
+      "wireCap": 1,
+      "stop": "maxTokens",
+      "count": 1,
+      "ms": 4518,
+      "repeat": 2
+    },
+    {
+      "arm": "jouzu",
+      "runtimeContext": 4096,
+      "wireCap": 1,
+      "stop": "maxTokens",
+      "count": 1,
+      "ms": 3210,
+      "repeat": 3
+    }
+  ],
+  "8k_same_task_jouzu": {
+    "arm": "jouzu",
+    "runtimeContext": 8192,
+    "wireCap": 480,
+    "stop": "eogToken",
+    "count": 67,
+    "ms": 11070
+  },
+  "4k_same_task_direct": {
+    "arm": "direct",
+    "runtimeContext": 4096,
+    "wireCap": 480,
+    "stop": "eogToken",
+    "count": 107,
+    "ms": 15444
+  }
+}

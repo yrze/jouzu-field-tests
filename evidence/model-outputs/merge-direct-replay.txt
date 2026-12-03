@@ -1,0 +1,22 @@
+```javascript
+function combine(oldRows, newRows) {
+  const result = new Map();
+  const seen = new Set();
+
+  for (const row of oldRows) {
+    if (!seen.has(row.key)) {
+      result.set(row.key, row);
+      seen.add(row.key);
+    }
+  }
+
+  for (const row of newRows) {
+    if (!seen.has(row.key)) {
+      result.set(row.key, row);
+      seen.add(row.key);
+    }
+  }
+
+  return Array.from(result.values());
+}
+```

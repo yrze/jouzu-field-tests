@@ -9,12 +9,17 @@ parser.add_argument("--require-forward-progress",action="store_true")
 args=parser.parse_args()
 here=Path(__file__).resolve().parent
 all_runs=[]
+session_ids=set()
 for case in ["normal","term","interrupt","unknown"]:
     for n in range(1,4):
         path=here / "artifacts" / f"{case}-{n}.json"
         r=json.loads(path.read_text())
         assert r["case"]==case and r["disk_checkpoint"] and r["test_unchanged"] and not r["errors"],(path,"fixture")
         assert r["enter_effects"]==1 and len(r["session_before_resume"])==len(r["session_after_resume"])==1,(path,"replay")
+        for k in ("build_session_sha256","review_session_sha256"):
+            assert len(r[k])==64 and r[k] not in session_ids,(path,k)
+            session_ids.add(r[k])
+        assert r["started_utc"].endswith("+00:00") and r["elapsed_seconds"]>0,(path,"run timing")
         cold=r["cold_checks"]
         assert r["review_exit"]==0 and cold["read_calls"]==4 and cold["old_marker_absent"] and cold["fresh_id"] and cold["completion"],(path,"review")
         assert sorted(r["handoff_packet"])==cold["files"] and len(cold["files"])==4,(path,"packet")

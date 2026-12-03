@@ -58,6 +58,10 @@
         {
           "path": "cases/03-research/observed.jsonl",
           "sha256": "fb929306f7af32be39005c710bc4fb0ebe983b7dfaf0f0c54206fa9e4214e372"
+        },
+        {
+          "path": "cases/03-research/blind-control-inputs.json",
+          "sha256": "8e94d9d86ca103205c1eab3fa823966a41da3fbba759be33635adc5b101c6f2f"
         }
       ]
     },
@@ -68,55 +72,55 @@
       "summary": "0/3 SIGINT continuation; 3/3 per other case; 12/12 cold handoff transfers",
       "readme": "cases/04-handoff/README.md",
       "evidence": "cases/04-handoff/artifacts/normal-1.json",
-      "sha256": "d86fa09167fe35f52f2ff28e2f43304c72810b579ae143d4c15ffd4f5f99f68d",
+      "sha256": "2edb6db9d39496b444d6c2a0bd2001e111031542b24dbe2338e9cac2210216db",
       "records": [
         {
           "path": "cases/04-handoff/artifacts/normal-1.json",
-          "sha256": "d86fa09167fe35f52f2ff28e2f43304c72810b579ae143d4c15ffd4f5f99f68d"
+          "sha256": "2edb6db9d39496b444d6c2a0bd2001e111031542b24dbe2338e9cac2210216db"
         },
         {
           "path": "cases/04-handoff/artifacts/normal-2.json",
-          "sha256": "d86fa09167fe35f52f2ff28e2f43304c72810b579ae143d4c15ffd4f5f99f68d"
+          "sha256": "d9f428098f1af2531374f818438c586f94634b4a759f4390c29d380653b79eb9"
         },
         {
           "path": "cases/04-handoff/artifacts/normal-3.json",
-          "sha256": "d86fa09167fe35f52f2ff28e2f43304c72810b579ae143d4c15ffd4f5f99f68d"
+          "sha256": "becd9afd5f7fd29228a11d28d5d6790e0cfd21f266827cbe0dab4051298e3210"
         },
         {
           "path": "cases/04-handoff/artifacts/term-1.json",
-          "sha256": "e9f9dcba18c0921f3facce7637925d741f0f56f6b1c6b093be91daf74b1c60de"
+          "sha256": "61d274bbfc10c55859eee1133f097253ed8b6c44fb3eb6318d122d5121f8995c"
         },
         {
           "path": "cases/04-handoff/artifacts/term-2.json",
-          "sha256": "e9f9dcba18c0921f3facce7637925d741f0f56f6b1c6b093be91daf74b1c60de"
+          "sha256": "9b3443184bbfe713c3aea01e4d47fb09a58745e0f27b455af9a117a79167176e"
         },
         {
           "path": "cases/04-handoff/artifacts/term-3.json",
-          "sha256": "e9f9dcba18c0921f3facce7637925d741f0f56f6b1c6b093be91daf74b1c60de"
+          "sha256": "2d098cf6f25d2aba3bfadfbccc77ccc77daad06984095d81a33031ff064fa20f"
         },
         {
           "path": "cases/04-handoff/artifacts/interrupt-1.json",
-          "sha256": "f6b4b991b87c4b17328a580028faa0b5fb4cff89d4d55125461775ffa6838775"
+          "sha256": "aff109d52f8825886b64ca6513bd1b782c77a32cfd294388064b76a8730af7bc"
         },
         {
           "path": "cases/04-handoff/artifacts/interrupt-2.json",
-          "sha256": "f6b4b991b87c4b17328a580028faa0b5fb4cff89d4d55125461775ffa6838775"
+          "sha256": "eefb7aa65f3e734bbea3fd880cd5b67fc4d3c4ed9500752b96f06e4971690705"
         },
         {
           "path": "cases/04-handoff/artifacts/interrupt-3.json",
-          "sha256": "f6b4b991b87c4b17328a580028faa0b5fb4cff89d4d55125461775ffa6838775"
+          "sha256": "32219b9e5abd78673ae35c8e19d5157412883a58c2f1c1850ba8be1fc605a34b"
         },
         {
           "path": "cases/04-handoff/artifacts/unknown-1.json",
-          "sha256": "b268be648168b11f2c901a14f08055541f4feb8f07a73e4b62d0b33df7544d24"
+          "sha256": "3a9716b61d0e6d5fe10db825da8df27eaa005af06166a8f8e47096d6658bff1a"
         },
         {
           "path": "cases/04-handoff/artifacts/unknown-2.json",
-          "sha256": "b268be648168b11f2c901a14f08055541f4feb8f07a73e4b62d0b33df7544d24"
+          "sha256": "82182607b9a7301f0b97909ec4208e9d0d10de0d82fe0e5a79461cf0d212e3a6"
         },
         {
           "path": "cases/04-handoff/artifacts/unknown-3.json",
-          "sha256": "b268be648168b11f2c901a14f08055541f4feb8f07a73e4b62d0b33df7544d24"
+          "sha256": "6b4aebc9145b94cff08209a10525e914f271838e386ca27810802cab60a373a9"
         }
       ]
     },
@@ -132,6 +136,56 @@
         {
           "path": "cases/05-data/observed-results.json",
           "sha256": "04277c01693d55bbd4d25ee23a5287c2a4246048dca19272936364d703aefe84"
+        }
+      ]
+    },
+    {
+      "id": "06-delegation",
+      "title": "Parallel delegation and queued control",
+      "arm": "native_subagent_scripted_loopback",
+      "summary": "Parallel B-before-A 3/3; serial B queued 3/3; both child results attributed to correct run IDs in all six.",
+      "readme": "cases/06-delegation/README.md",
+      "records": [
+        {
+          "path": "cases/06-delegation/artifacts/parallel-1.json",
+          "sha256": "a899b1713c0dfed49700d122f7552a3eb4d105b4c3d1db3d6554b54d5ebf13ae"
+        },
+        {
+          "path": "cases/06-delegation/artifacts/parallel-2.json",
+          "sha256": "8f7435b318d8f9e4da0efb3e637e7dbbb21c1a15ce15ccf738037607c31d67a6"
+        },
+        {
+          "path": "cases/06-delegation/artifacts/parallel-3.json",
+          "sha256": "94666a707c4b8dd33fd4d3fd1479857f4cd21ca85182d73427f849d7ba3721c5"
+        },
+        {
+          "path": "cases/06-delegation/artifacts/serial-1.json",
+          "sha256": "40ab07b2b43e5fbb592feda35085210a25819e75c75043a19b0c72345eeaf5f5"
+        },
+        {
+          "path": "cases/06-delegation/artifacts/serial-2.json",
+          "sha256": "8f00a95d8d1d2df2dd7f8e2ca41212638633480c6fdea54e0ed495025c4f77c3"
+        },
+        {
+          "path": "cases/06-delegation/artifacts/serial-3.json",
+          "sha256": "e29d83897f1bc164d6e29b2f86913273a73af92e82fcf31d2e6a33d0166a6f50"
+        }
+      ]
+    },
+    {
+      "id": "07-context",
+      "title": "Context compaction and exact recall",
+      "arm": "manual_rpc_vcc_scripted_loopback",
+      "summary": "Exact recall after one VCC compaction in 3/3, and after two in one additional control; original source not read again; negative lookup did not match.",
+      "readme": "cases/07-context/README.md",
+      "records": [
+        {
+          "path": "cases/07-context/observed-results.json",
+          "sha256": "45cb8c87a59aac2d23ddf4aca59ed8ea1468795461b31263695d713c850b66d7"
+        },
+        {
+          "path": "cases/07-context/second-compaction.json",
+          "sha256": "922d8dc65590c03b645c2927e96747942e913eaf19258a7b562872b9f3418135"
         }
       ]
     }
@@ -175,6 +229,10 @@
         {
           "path": "evidence/local-context/observed.jsonl",
           "sha256": "e3e7f05dc7c9dac09a359e63030b43819eb6a83c2794b4721755f094e19890c5"
+        },
+        {
+          "path": "evidence/local-context/real-model-controls.json",
+          "sha256": "4d337efed38e6e10849f316b271601b793b1efa33a6c1a6fa3e13f8d77fbcce0"
         }
       ]
     },
@@ -191,7 +249,28 @@
     {
       "id": "local-model-comparison",
       "readme": "evidence/LOCAL_MODEL_COMPARISON.md",
-      "records": []
+      "records": [
+        {
+          "path": "evidence/model-outputs/controls.json",
+          "sha256": "e5a0dec83085b36032b22921e8b2159cfbbd53cae9c3ae6b5eab9d0e7d9c0768"
+        },
+        {
+          "path": "evidence/model-outputs/interval-direct-replay.txt",
+          "sha256": "6764531f07e6f25937daab9fc2f504cfdeaea304d47e5cc533bc860c592e0f03"
+        },
+        {
+          "path": "evidence/model-outputs/interval-jouzu.txt",
+          "sha256": "6764531f07e6f25937daab9fc2f504cfdeaea304d47e5cc533bc860c592e0f03"
+        },
+        {
+          "path": "evidence/model-outputs/merge-direct-replay.txt",
+          "sha256": "94333a490c31f41073d390d81cfcab5084c6ea2fec6354ed08661f6954192602"
+        },
+        {
+          "path": "evidence/model-outputs/merge-jouzu.txt",
+          "sha256": "94333a490c31f41073d390d81cfcab5084c6ea2fec6354ed08661f6954192602"
+        }
+      ]
     }
   ]
 }

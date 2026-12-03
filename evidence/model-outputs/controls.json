@@ -1,0 +1,115 @@
+{
+  "jouzu": "0.2.6",
+  "task_note": "Exact rendered Jouzu system and user messages supplied directly to the same local adapter; text-only. Artifacts contain synthetic functions.",
+  "pairs": [
+    {
+      "task": "interval",
+      "same_model_visible_prompt": true,
+      "output_bytes_match": true,
+      "outputs": {
+        "jouzu": {
+          "path": "evidence/model-outputs/interval-jouzu.txt",
+          "sha256": "6764531f07e6f25937daab9fc2f504cfdeaea304d47e5cc533bc860c592e0f03"
+        },
+        "direct-replay": {
+          "path": "evidence/model-outputs/interval-direct-replay.txt",
+          "sha256": "6764531f07e6f25937daab9fc2f504cfdeaea304d47e5cc533bc860c592e0f03"
+        }
+      }
+    },
+    {
+      "task": "merge",
+      "same_model_visible_prompt": true,
+      "output_bytes_match": true,
+      "outputs": {
+        "jouzu": {
+          "path": "evidence/model-outputs/merge-jouzu.txt",
+          "sha256": "94333a490c31f41073d390d81cfcab5084c6ea2fec6354ed08661f6954192602"
+        },
+        "direct-replay": {
+          "path": "evidence/model-outputs/merge-direct-replay.txt",
+          "sha256": "94333a490c31f41073d390d81cfcab5084c6ea2fec6354ed08661f6954192602"
+        }
+      }
+    }
+  ],
+  "public_grades": [
+    {
+      "name": "overlap",
+      "arm": "direct",
+      "strict": true,
+      "passed": 11,
+      "total": 13,
+      "failed": [
+        "no numeric coercion: Error: incorrect result",
+        "nonfinite: Error: incorrect result"
+      ],
+      "normalizedHash": "6d5d3d6dbbd1ebe44227ca30464e7628075bfdce855b4a31e407d5a89ea72957"
+    },
+    {
+      "name": "queue",
+      "arm": "direct",
+      "strict": true,
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "normalizedHash": "ade854c3ef85f1eaaa4b11c7318f3727372243748c412f56c79032da053d0d5f"
+    },
+    {
+      "name": "unique",
+      "arm": "direct",
+      "strict": true,
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "normalizedHash": "75e8e21c21221550a803d2eb525ac07a21b80aa028f760d05ef1ffc6ed84c852"
+    },
+    {
+      "name": "overlap",
+      "arm": "jouzu",
+      "strict": true,
+      "passed": 11,
+      "total": 13,
+      "failed": [
+        "no numeric coercion: Error: incorrect result",
+        "nonfinite: Error: incorrect result"
+      ],
+      "normalizedHash": "ccbbc8186a0fb602701f6f315e6030153af521fdf7e7286a2880495be09db7aa"
+    },
+    {
+      "name": "queue",
+      "arm": "jouzu",
+      "strict": true,
+      "passed": 5,
+      "total": 9,
+      "failed": [
+        "larger revision: Error: incorrect result",
+        "negative revisions: Error: incorrect result",
+        "first seen order: Error: incorrect result",
+        "proto key: Error: incorrect result"
+      ],
+      "normalizedHash": "f72bca4c98ea233fca0b68c4a3e63ced4a8b62eb7f68d1ff96793c41cf9f868e"
+    },
+    {
+      "name": "unique",
+      "arm": "jouzu",
+      "strict": true,
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "normalizedHash": "75e8e21c21221550a803d2eb525ac07a21b80aa028f760d05ef1ffc6ed84c852"
+    },
+    {
+      "name": "overlap",
+      "arm": "replay",
+      "strict": true,
+      "passed": 11,
+      "total": 13,
+      "failed": [
+        "no numeric coercion: Error: incorrect result",
+        "nonfinite: Error: incorrect result"
+      ],
+      "normalizedHash": "ccbbc8186a0fb602701f6f315e6030153af521fdf7e7286a2880495be09db7aa"
+    }
+  ]
+}

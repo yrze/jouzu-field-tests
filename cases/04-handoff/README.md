@@ -9,7 +9,7 @@ Jouzu 0.2.6 returned exit code 0 when we reopened an interrupted print session w
 | SIGINT at the same point | Signal 2 | **0/3** | Fail | 5/8 |
 | SIGTERM after a shell write, before the provider received its result | 143 | 3/3 | Pass | 7/8 |
 
-Each row contains three fresh runs with the same scripted provider. In every run the first edit reached disk and the reopened process returned 0. The counts describe repeatability on this build, not a failure rate across users.
+Each row contains three fresh runs with the same scripted provider. The JSON records now include a UTC start time and separate hashes of the synthetic builder and reviewer session IDs. In every run the first edit reached disk and the reopened process returned 0. The counts describe repeatability on this build, not a failure rate across users.
 
 ## What changed between sessions
 

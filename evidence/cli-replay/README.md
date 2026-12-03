@@ -39,3 +39,5 @@ In the final two commands the mock captures `max_completion_tokens` from actual 
 - The runner uses its own independent success criteria; it intentionally exits nonzero for the observed SIGINT false-success reproduction.
 
 Sources: [Jouzu flow control](https://platform.shisa.ai/en/jouzu/docs/#flow-control) and [0.2.7 changelog](https://github.com/shisa-ai/jouzu/blob/main/CHANGELOG.md#027---2026-12-03).
+
+In the raw result, `failures` lists problems in the replay provider or the test transport. Inspect `exact_final`, the hidden-check count and the CLI exit separately for the product outcome. An empty `failures` array does not mean that the fixture task finished.

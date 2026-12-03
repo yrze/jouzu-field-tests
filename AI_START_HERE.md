@@ -1,6 +1,6 @@
 # Review the Jouzu field tests with an AI
 
-Read [REPORT.md](REPORT.md) first. Use [the evidence index](evidence/INDEX.json) to open the five case write-ups and the cited run records. Paths in the index are relative to the repository root. See [methodology](evidence/METHODOLOGY.md) if you need to distinguish the test arms.
+Read [REPORT.md](REPORT.md) first. Use [the evidence index](evidence/INDEX.json) to open the seven case write-ups and the cited run records. Paths in the index are relative to the repository root. See [methodology](evidence/METHODOLOGY.md) if you need to distinguish the test arms.
 
 ## Prompt to copy
 

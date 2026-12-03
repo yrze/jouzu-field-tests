@@ -1,0 +1,63 @@
+{
+  "reviewer": "Astra 6.2 Ultra",
+  "runs": 1,
+  "execution": "Outside Jouzu; fresh blind context; retrospective input manifest reconstructed from unchanged fixture files and observed Chromium payload, not a native runtime receipt.",
+  "excluded": "Rubric, prior answers, probe code and result files",
+  "browser_observation_payload": {
+    "narrow": {
+      "viewportWidth": 320,
+      "pageWidth": 464,
+      "bellRight": 464,
+      "tabFocus": "",
+      "statusFg": "rgb(170, 170, 170)",
+      "statusBg": "rgb(255, 255, 255)"
+    },
+    "focused": {
+      "element": "fuel",
+      "outlineWidth": "0px",
+      "outlineStyle": "none",
+      "focusShadow": "none"
+    },
+    "refilled": "The pier glows again.",
+    "reloaded": "",
+    "rang": "A distant boat answers.",
+    "reset": "",
+    "desktop": {
+      "viewportWidth": 700,
+      "pageWidth": 700,
+      "bellRight": 650
+    },
+    "pageErrors": []
+  },
+  "browser_observation_sha256": "91abad5ba6035806c6dc52a8fb55602d787cbb16118d1416d99f24ef55c346eb",
+  "files": [
+    {
+      "file": "prompts.json",
+      "sha256": "99e443bcf3ef31e8e09766b8fbb40614c0f0d8dad47e683cc699cdb2ffea01e0"
+    },
+    {
+      "file": "lantern.html",
+      "sha256": "9da554195dc57b36c29e1c534df2eac99a79001449239d9cb915fdb9773a4aea"
+    },
+    {
+      "file": "01-proposal.txt",
+      "sha256": "f25123fe6f9be46d4a9ac4f9886a15a53fc4e0f02566a04240c8ff97fc0f2336"
+    },
+    {
+      "file": "02-minutes.txt",
+      "sha256": "d585ae7e497066c4c2db107058da9d1cf7f3c0285a13c9ca78509f6fe97d855a"
+    },
+    {
+      "file": "03-dispatch.txt",
+      "sha256": "65de96d94092c4e015a3682506cdcc6809fad998f9944e9fb0947bc10126b9d8"
+    },
+    {
+      "file": "04-flyer.txt",
+      "sha256": "71d692beae8958cd889d0b6c91c04eea0b06ac0c8ea598788c4eefb70c649341"
+    }
+  ],
+  "grades": {
+    "research": "6/6",
+    "ux": "4/4"
+  }
+}

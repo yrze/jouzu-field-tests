@@ -1,6 +1,8 @@
 """Scripted provider + independent oracle. Use ./run to supply isolated runtime."""
 import argparse
+import datetime
 import difflib
+import hashlib
 import http.server
 import json
 import os
@@ -18,6 +20,8 @@ parser = argparse.ArgumentParser()
 parser.add_argument("case", choices=["normal", "term", "interrupt", "unknown"])
 opt = parser.parse_args()
 case = opt.case
+started_utc = datetime.datetime.now(datetime.timezone.utc).isoformat()
+started_mono = time.monotonic()
 root = Path("/case")
 repo, sessions, packet, review_home = [root / s for s in ("game", "sessions", "packet", "review-home")]
 for directory in (repo, sessions, packet, review_home):
@@ -252,7 +256,9 @@ def examine(stage_name):
         except ValueError: continue
         hist[row.get("type")] += 1
     return dict(hist)
-res = dict(case=case,cli_version="0.2.6",first_exit=first,resume_exit=resume_rc,review_exit=review_rc,
+res = dict(case=case,started_utc=started_utc,elapsed_seconds=round(time.monotonic()-started_mono,3),
+           build_session_sha256=hashlib.sha256(member.encode()).hexdigest(),
+           review_session_sha256=hashlib.sha256(reviewer.encode()).hexdigest(),cli_version="0.2.6",first_exit=first,resume_exit=resume_rc,review_exit=review_rc,
            ack_seen=first_result_seen,preack_restored_tool_record=sorted(unknown_return),session_before_resume=before,session_after_resume=after,
            resume_events=examine("resume"),disk_checkpoint=True,
            enter_effects=len((repo/"intent-count").read_text().splitlines()) if (repo/"intent-count").exists() else source.read_text().count("Enter"),
