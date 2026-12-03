@@ -1,4 +1,6 @@
-# Next test scenarios (planned, not run)
+# Original test plan
+
+This is the specification written before the runs. [Round 2 results](round2/REPORT.md) distinguish executed checks from work still open.
 
 | Scenario | What we give the agent | What counts as a result |
 |---|---|---|

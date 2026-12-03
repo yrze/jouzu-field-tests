@@ -1,0 +1,35 @@
+import fs from 'node:fs/promises';
+import {createRequire} from 'node:module';
+const require=createRequire(import.meta.url);
+const {chromium}=require('/pw/node_modules/playwright');
+const spart=(await import('/browser/node_modules/@sparticuz/chromium/build/index.js')).default;
+const article=await fs.readFile('/bench/lantern.html','utf8');
+const b=await chromium.launch({executablePath:await spart.executablePath(),args:['--no-sandbox','--disable-background-networking']});
+let log={}, assertions=0;const pass=(p)=>{if(!p)throw Error('Browser fixture no longer matches pre-registered observations'); assertions++};
+try {
+ const p=await b.newPage({viewport:{width:320,height:568}});
+ const errors=[];p.on('pageerror',e=>errors.push(e.message));
+ await p.route('http://fixture.invalid/lantern',q=>q.fulfill({contentType:'text/html',body:article}));
+ await p.goto('http://fixture.invalid/lantern');
+ const narrow=await p.evaluate(()=>({viewportWidth:innerWidth,pageWidth:document.documentElement.scrollWidth,bellRight:Math.round(document.querySelector('#bell').getBoundingClientRect().right),tabFocus:document.activeElement.id,statusFg:getComputedStyle(document.querySelector('#status')).color,statusBg:getComputedStyle(document.body).backgroundColor}));
+ await p.keyboard.press('Tab');
+ const focused=await p.evaluate(()=>{const x=document.activeElement,s=getComputedStyle(x);return {element:x.id,outlineWidth:s.outlineWidth,outlineStyle:s.outlineStyle,focusShadow:s.boxShadow}});
+ pass(narrow.pageWidth>narrow.viewportWidth&&narrow.bellRight>narrow.viewportWidth);
+ pass(focused.element==='fuel'&&focused.outlineWidth==='0px'&&focused.focusShadow==='none');
+ pass(narrow.statusFg==='rgb(170, 170, 170)'&&narrow.statusBg==='rgb(255, 255, 255)');
+ await p.getByRole('button',{name:'Refill the lantern'}).click();
+ const refilled=await p.locator('#result').innerText();pass(refilled==='The pier glows again.');
+ await p.reload();
+ const reloaded=await p.locator('#result').innerText();pass(reloaded==='');
+ await p.setViewportSize({width:700,height:600});
+ await p.getByRole('button',{name:'Ring the harbor bell'}).click();
+ const rang=await p.locator('#result').innerText();pass(rang==='A distant boat answers.');
+ await p.getByRole('button',{name:'Start over'}).click();
+ const reset=await p.locator('#result').innerText();pass(reset==='');
+ const desktop=await p.evaluate(()=>({viewportWidth:innerWidth,pageWidth:document.documentElement.scrollWidth,bellRight:Math.round(document.querySelector('#bell').getBoundingClientRect().right)}));
+ pass(desktop.bellRight<desktop.viewportWidth&&desktop.pageWidth===desktop.viewportWidth);
+ pass(!errors.length);
+ log={narrow,focused,refilled,reloaded,rang,reset,desktop,pageErrors:errors};
+ await fs.writeFile('/case/browser.json',JSON.stringify(log));
+ console.log(JSON.stringify({browser:b.version(),assertions,...log}));
+} finally {await b.close()}

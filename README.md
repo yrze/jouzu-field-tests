@@ -2,6 +2,8 @@
 
 Independent feedback on **Jouzu 0.2.6** from isolated Linux/Node 24.22.3 runs, with synthetic repositories, public documentation and no cloud credentials. This repository contains test fixtures and results, not Jouzu's code or any private project.
 
+> **Round 2 is available.** [Read the report](round2/REPORT.md), [browse the evidence index](round2/RUN_INDEX.json), or [review it with an AI](round2/AI_REVIEW.md).
+
 ## What worked
 
 The actual CLI read a source file, edited it, ran a failing test, repaired the implementation and ran the test again. An independent grader passed five unseen cases and verified that the test file was unchanged. Clean reopen and reopen after a controlled SIGTERM both recovered the checkpoint without repeating the first edit. A one-off 503 recovered; persistent 503s and a structured invalid-key 401 returned nonzero and left the files alone.
@@ -20,4 +22,4 @@ The 4K behavior traces to Pi's fixed 4096-token safety reserve; it is also prese
 - [Short-context wire probe](local-context/) is the quickest check. It uses a loopback provider, with no real model or credentials.
 - [CLI replay, recovery and provider-error fixtures](cli-replay/) include exact commands and observed outputs. This scripted provider tests the harness, not the model's ability to pick actions.
 - [Local model comparison](LOCAL_MODEL_COMPARISON.md) separates prompt effects from transport. Matching the exact model-visible Jouzu prompt reproduced its outputs byte-for-byte on two direct controls.
-- [Next test scenarios](TEST_PLAN.md) describes the planned broader evaluation. Those scenarios are not reported as run.
+- [Next test scenarios](TEST_PLAN.md) is the original specification. The round 2 report says which checks ran and which remain open.

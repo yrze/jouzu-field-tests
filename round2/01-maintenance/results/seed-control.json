@@ -1,0 +1,14 @@
+{
+  "duplicate_from_history": false,
+  "duplicate_in_batch": false,
+  "different_person_same_id": true,
+  "distinct_repeated_kind": true,
+  "chronology_empty": true,
+  "wrong_person": false,
+  "wrong_chapter": false,
+  "future_witness": false,
+  "same_day_not_prior": false,
+  "valid_earlier_witness": true,
+  "within_batch_order": true,
+  "nonmutating_and_order": true
+}

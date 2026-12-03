@@ -1,0 +1,22 @@
+#!/bin/bash
+set -eu
+d="$(cd "$(dirname "$0")" && pwd -P)"
+runtime="$(dirname "$(dirname "$(command -v node)")")"
+: "${JOUZU_INSTALL_ROOT:?Set to an npm prefix containing node_modules/jouzu}"
+: "${PLAYWRIGHT_ROOT:?Set to the installed playwright package directory}"
+: "${PLAYWRIGHT_CORE_ROOT:?Set to the installed playwright-core package directory}"
+: "${CHROMIUM_PACKAGE_ROOT:?Set to the npm prefix containing node_modules/@sparticuz/chromium}"
+case "${1:-scripted}" in scripted|browser) ;; *) echo "Use scripted [repeats] or browser. The local-model arm is a recorded result." >&2; exit 2 ;; esac
+exec unshare -Urn /usr/bin/python3 -c '
+import fcntl,os,socket,struct,sys
+s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM)
+fcntl.ioctl(s,0x8914,struct.pack("16sH14x",b"lo",1))
+s.close()
+os.execvp(sys.argv[1],sys.argv[1:])' \
+bwrap --unshare-pid --unshare-ipc --unshare-uts --die-with-parent --new-session --clearenv \
+ --ro-bind /usr /usr --ro-bind-try /lib /lib --ro-bind-try /lib64 /lib64 --ro-bind "$runtime" /node \
+ --ro-bind "$JOUZU_INSTALL_ROOT" /app --ro-bind "$CHROMIUM_PACKAGE_ROOT" /browser \
+ --ro-bind "$PLAYWRIGHT_ROOT" /pw/node_modules/playwright --ro-bind "$PLAYWRIGHT_CORE_ROOT" /pw/node_modules/playwright-core \
+ --ro-bind "$d" /bench --tmpfs /case --tmpfs /tmp --proc /proc --dev /dev \
+ --setenv PATH /node/bin:/usr/bin --setenv TERM xterm-256color --setenv HOME /case --chdir /case \
+ /usr/bin/python3 /bench/probe.py "$@"

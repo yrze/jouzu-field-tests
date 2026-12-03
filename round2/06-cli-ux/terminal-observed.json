@@ -1,0 +1,62 @@
+[
+  {
+    "cols": 80,
+    "rows": 24,
+    "selected_ui_language": "en",
+    "initial_language_prompt": true,
+    "response_language_prompt_in_english": true,
+    "shisa_connect_prompt_localized": true,
+    "booted": true,
+    "showed_401": true,
+    "status_panel_emitted": true,
+    "provider_requests": [
+      "error"
+    ],
+    "active": true
+  },
+  {
+    "cols": 80,
+    "rows": 24,
+    "selected_ui_language": "ja",
+    "initial_language_prompt": true,
+    "response_language_prompt_in_english": true,
+    "shisa_connect_prompt_localized": true,
+    "booted": true,
+    "showed_401": true,
+    "status_panel_emitted": true,
+    "provider_requests": [
+      "error"
+    ],
+    "active": true
+  },
+  {
+    "cols": 120,
+    "rows": 40,
+    "selected_ui_language": "en",
+    "initial_language_prompt": true,
+    "response_language_prompt_in_english": true,
+    "shisa_connect_prompt_localized": true,
+    "booted": true,
+    "showed_401": true,
+    "status_panel_emitted": true,
+    "provider_requests": [
+      "error"
+    ],
+    "active": true
+  },
+  {
+    "cols": 120,
+    "rows": 40,
+    "selected_ui_language": "ja",
+    "initial_language_prompt": true,
+    "response_language_prompt_in_english": true,
+    "shisa_connect_prompt_localized": true,
+    "booted": true,
+    "showed_401": true,
+    "status_panel_emitted": true,
+    "provider_requests": [
+      "error"
+    ],
+    "active": true
+  }
+]

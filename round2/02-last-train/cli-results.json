@@ -1,0 +1,80 @@
+{
+  "jouzu": "0.2.6",
+  "node": "24.22.3",
+  "provider": "scripted OpenAI-compatible SSE on isolated loopback",
+  "sourced_from": "real CLI events + disk state",
+  "runs": [
+    {
+      "run": 1,
+      "elapsed_seconds": 12.607,
+      "cli_exit": 0,
+      "initial_files": [],
+      "final_files": [
+        "index.html"
+      ],
+      "tool_execution_ends": {
+        "bash ok": 2,
+        "write ok": 1,
+        "read ok": 1
+      },
+      "provider_trace": [
+        "list",
+        "create",
+        "readback",
+        "verify",
+        "done"
+      ],
+      "sha256": "eae35e25232d73c72728949ec3b798bd8bbf6f5e7ec96434c383c09c0231d0d5",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "run": 2,
+      "elapsed_seconds": 9.396,
+      "cli_exit": 0,
+      "initial_files": [],
+      "final_files": [
+        "index.html"
+      ],
+      "tool_execution_ends": {
+        "bash ok": 2,
+        "write ok": 1,
+        "read ok": 1
+      },
+      "provider_trace": [
+        "list",
+        "create",
+        "readback",
+        "verify",
+        "done"
+      ],
+      "sha256": "eae35e25232d73c72728949ec3b798bd8bbf6f5e7ec96434c383c09c0231d0d5",
+      "ok": true,
+      "errors": []
+    },
+    {
+      "run": 3,
+      "elapsed_seconds": 11.636,
+      "cli_exit": 0,
+      "initial_files": [],
+      "final_files": [
+        "index.html"
+      ],
+      "tool_execution_ends": {
+        "bash ok": 2,
+        "write ok": 1,
+        "read ok": 1
+      },
+      "provider_trace": [
+        "list",
+        "create",
+        "readback",
+        "verify",
+        "done"
+      ],
+      "sha256": "eae35e25232d73c72728949ec3b798bd8bbf6f5e7ec96434c383c09c0231d0d5",
+      "ok": true,
+      "errors": []
+    }
+  ]
+}

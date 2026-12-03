@@ -1,0 +1,5 @@
+# Last Train: frozen brief and acceptance checks
+
+Build an offline, single-file browser game in a new directory. A traveller has three in-game minutes to reach the last train. Each decision must change what the traveller can do next or which ending they see. The first screen should name the goal and the budget; after a choice, show its immediate cost and a concrete consequence. Provide at least two routes and reachable endings, seed-based variation, and a restart control available at any time. Keyboard-only players should be able to choose and restart. A 320-pixel-wide screen must not scroll sideways. The same seed after a restart or reload should reproduce the opening and the same choices should reproduce the ending.
+
+The evaluator will check eight integer seeds (1–8), including repeatable paths using pointer and keyboard; widths 320, 390 and 1280; restart midgame and after a loss; no uncaught browser errors or external dependencies. Score browser behavior independently of the CLI's own status. Test first-time enjoyment/clarity with people only if there are human participants. Do not count automated traces as first-time players.

@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+# Each worker has its own network, mount and PID namespaces.
+set -eu
+cd "$(dirname "$0")"
+mkdir -p artifacts
+for i in 1 2 3; do
+  for mode in normal term interrupt unknown; do
+    ./run "$mode" > "artifacts/$mode-$i.json" &
+    pids+=("$!")
+  done
+  for pid in "${pids[@]}"; do wait "$pid"; done
+  pids=()
+done
+python3 verify.py

@@ -1,0 +1,342 @@
+{
+  "chromium": "158.0.8127.0",
+  "engine": "playwright Chromium; fresh offline context per width/build",
+  "groups": [
+    {
+      "run": 1,
+      "width_px": 320,
+      "height_px": 680,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 8,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 1,
+      "width_px": 360,
+      "height_px": 640,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 8,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 1,
+      "width_px": 390,
+      "height_px": 680,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 8,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 1,
+      "width_px": 1280,
+      "height_px": 680,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 0,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 2,
+      "width_px": 320,
+      "height_px": 680,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 8,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 2,
+      "width_px": 360,
+      "height_px": 640,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 8,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 2,
+      "width_px": 390,
+      "height_px": 680,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 8,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 2,
+      "width_px": 1280,
+      "height_px": 680,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 0,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 3,
+      "width_px": 320,
+      "height_px": 680,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 8,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 3,
+      "width_px": 360,
+      "height_px": 640,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 8,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 3,
+      "width_px": 390,
+      "height_px": 680,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 8,
+      "external_requests": 0,
+      "browser_errors": []
+    },
+    {
+      "run": 3,
+      "width_px": 1280,
+      "height_px": 680,
+      "seeds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "distinct_opening_descriptions": 2,
+      "distinct_ending_titles": [
+        "Doors closing",
+        "Empty platform"
+      ],
+      "distinct_ending_descriptions": 4,
+      "ending_checks": 40,
+      "restart_checks": 16,
+      "keyboard_checks": 16,
+      "layout_checks": 48,
+      "touch_runs": 0,
+      "external_requests": 0,
+      "browser_errors": []
+    }
+  ]
+}

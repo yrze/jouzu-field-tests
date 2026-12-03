@@ -1,0 +1,38 @@
+{
+  "idle_at_start": true,
+  "error": {
+    "prompt_ack_success": true,
+    "same_session": true,
+    "idle_after": true,
+    "last_role": "assistant",
+    "stop_reason": "error",
+    "error_detail": "401: {\"message\":\"Synthetic authentication failure.\",\"type\":\"invalid_request_error\",\"code\":\"invalid_api_key\"}"
+  },
+  "block": {
+    "prompt_ack_success": true,
+    "provider_received": true,
+    "streaming_while_blocked": true,
+    "abort_ack_success": true,
+    "same_session": true,
+    "idle_after": true,
+    "last_role": "assistant",
+    "stop_reason": "aborted",
+    "error_detail": "Request aborted"
+  },
+  "ok": {
+    "prompt_ack_success": true,
+    "same_session": true,
+    "idle_after": true,
+    "last_role": "assistant",
+    "stop_reason": "stop",
+    "error_detail": null,
+    "japanese_in_history": true,
+    "japanese_reply": true
+  },
+  "requests": [
+    "error",
+    "block",
+    "ok"
+  ],
+  "expected": true
+}

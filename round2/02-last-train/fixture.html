@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Train</title><style>
+*{box-sizing:border-box}body{font:18px/1.5 system-ui;background:#102231;color:#fff;margin:0}main{max-width:37rem;padding:1rem;margin:auto}h1{margin:0}p{max-width:46ch}button{display:block;margin:10px 0;padding:12px 15px;width:100%;text-align:left;font:inherit;color:#102231;background:#eff2df;border:0;border-radius:6px}button:focus-visible{outline:4px solid #f5bd59;outline-offset:2px}button small{display:block}.bar{color:#bcebd4}#reset{width:auto;background:none;color:#fff;text-decoration:underline;padding-left:0}
+</style><main><h1>Last Train</h1><p>Reach platform 9 before the last train leaves. Each move spends station time.</p><div class="bar" id="status"></div><section aria-live="polite"><h2 id="scene"></h2><p id="detail"></p></section><div id="moves"></div><button id="reset" type="button">Restart this seed (R)</button><p><small>Use 1 or 2 to choose, or Tab then Enter.</small></p></main><script>
+'use strict';
+const seed=Number(new URLSearchParams(location.search).get('seed')||1)>>>0;
+const delay=1+((Math.imul(seed,1664525)+1013904223)>>>0)%2;
+const el=id=>document.getElementById(id);let t,node,detail;
+const places={hall:'Ticket hall',bridge:'Footbridge',passage:'Service passage',won:'Doors closing',miss:'Empty platform'};
+function init(){t=3;node='hall';detail='The departure board flickers. The footbridge sign reads '+delay+' min; the passage takes 1 min.';render()}
+function choose(n){
+ const next=routes()[n];if(!next)return;
+ t=Math.max(-1,t-next[1]);node=next[2];detail=next[3];
+ if(node==='train'){node=t<0?'miss':'won';detail=t<0?'The departure bell cuts through the tunnel. The last carriage has gone.':detail}
+ render();
+}
+function routes(){
+ if(node==='hall')return [['Cross the footbridge',delay,'bridge','You cross above the tracks. A queue has formed at the gate.'],['Take the service passage',1,'passage','A porter unlocks the platform gate. His trolley tips beside you.']];
+ if(node==='bridge')return [['Go straight to the gate',1,'train','You squeeze through the gate and into the last carriage.'],['Queue for a warm drink',3,'train','You board with a warm cup.']];
+ if(node==='passage')return [['Help the porter first',2,'train','You steady his trolley. He holds the carriage door for you.'],['Catch the train without stopping',1,'train','You catch a window seat. The porter waves from the platform.']];
+ return [];
+}
+function render(){
+ el('status').textContent='Station time remaining: '+Math.max(0,t)+' min · Seed '+seed;el('scene').textContent=places[node];el('detail').textContent=detail;
+ const m=el('moves');m.replaceChildren();routes().forEach((r,i)=>{const b=document.createElement('button');b.type='button';b.textContent=(i+1)+'. '+r[0]+' ('+r[1]+' min)';b.onclick=()=>choose(i);m.append(b)});
+}
+el('reset').onclick=init;document.addEventListener('keydown',e=>{if(e.ctrlKey||e.metaKey||e.altKey||e.repeat)return;const k=e.key.toLowerCase();if(k==='r')init();else if(k==='1'||k==='2')choose(Number(k)-1)});init();
+</script></html>

@@ -1,0 +1,5 @@
+#!/bin/bash
+# Usage: run-case /path/to/fresh-working-directory /path/to/jouzu-install-with-node_modules
+set -eu
+d=$(cd "$(dirname "$0")" && pwd -P); root=$(cd "$1" && pwd -P); install=$(cd "$2" && pwd -P); nodepath=$(dirname "$(dirname "$(readlink -f "$(command -v node)")")")
+exec unshare -Urn /usr/bin/python3 -c 'import socket,fcntl,struct,os,sys;s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM);fcntl.ioctl(s,0x8914,struct.pack("16sH14x",b"lo",1));s.close();os.execvp(sys.argv[1],sys.argv[1:])' bwrap --unshare-pid --unshare-ipc --unshare-uts --die-with-parent --new-session --clearenv --ro-bind /usr /usr --ro-bind-try /lib /lib --ro-bind-try /lib64 /lib64 --ro-bind "$nodepath" /node --ro-bind "$install" /app --ro-bind "$d" /bench --bind "$root" /case --tmpfs /tmp --proc /proc --dev /dev --setenv PATH /node/bin:/usr/bin --setenv TERM xterm-256color --chdir /case /usr/bin/python3 /bench/replay.py

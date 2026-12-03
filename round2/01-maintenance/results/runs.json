@@ -1,0 +1,229 @@
+{
+  "scenario": "existing-game-maintenance",
+  "jouzu": "0.2.6",
+  "provider": "typed deterministic loopback fixture",
+  "runs": [
+    {
+      "cli_exit": 0,
+      "turns": [
+        "baseline",
+        "locate",
+        "read",
+        "fix_key",
+        "partial",
+        "fix_time",
+        "targeted",
+        "full",
+        "report"
+      ],
+      "provider_errors": [],
+      "observations": [
+        {
+          "after": "baseline",
+          "visible_test_results": [
+            "FAIL: test_title_case (test_captions.Captions.test_title_case)",
+            "FAIL: test_delivery_retry (test_diary.Diary.test_delivery_retry)",
+            "FAIL: test_someone_elses_absence (test_diary.Diary.test_someone_elses_absence)",
+            "Ran 3 tests in 0.001s",
+            "FAILED (failures=3)"
+          ]
+        },
+        {
+          "after": "partial",
+          "visible_test_results": [
+            "FAIL: test_someone_elses_absence (test_diary.Diary.test_someone_elses_absence)",
+            "Ran 2 tests in 0.001s",
+            "FAILED (failures=1)"
+          ]
+        },
+        {
+          "after": "targeted",
+          "visible_test_results": [
+            "Ran 2 tests in 0.000s",
+            "OK"
+          ]
+        },
+        {
+          "after": "full",
+          "visible_test_results": [
+            "FAIL: test_title_case (test_captions.Captions.test_title_case)",
+            "Ran 3 tests in 0.001s",
+            "FAILED (failures=1)"
+          ]
+        }
+      ],
+      "final_report_seen": true,
+      "changed": [
+        "diary.py"
+      ],
+      "result_sha256": "5df7e07f6412aec1c71c355337443f36893e23a427f9070c129b2ef073b5235e",
+      "elapsed_s": 5.103,
+      "hidden": {
+        "duplicate_from_history": true,
+        "duplicate_in_batch": true,
+        "different_person_same_id": true,
+        "distinct_repeated_kind": true,
+        "chronology_empty": true,
+        "wrong_person": true,
+        "wrong_chapter": true,
+        "future_witness": true,
+        "same_day_not_prior": true,
+        "valid_earlier_witness": true,
+        "within_batch_order": true,
+        "nonmutating_and_order": true
+      },
+      "hidden_passed": 12,
+      "hidden_total": 12,
+      "trace_valid": true,
+      "pass": true
+    },
+    {
+      "cli_exit": 0,
+      "turns": [
+        "baseline",
+        "locate",
+        "read",
+        "fix_key",
+        "partial",
+        "fix_time",
+        "targeted",
+        "full",
+        "report"
+      ],
+      "provider_errors": [],
+      "observations": [
+        {
+          "after": "baseline",
+          "visible_test_results": [
+            "FAIL: test_title_case (test_captions.Captions.test_title_case)",
+            "FAIL: test_delivery_retry (test_diary.Diary.test_delivery_retry)",
+            "FAIL: test_someone_elses_absence (test_diary.Diary.test_someone_elses_absence)",
+            "Ran 3 tests in 0.002s",
+            "FAILED (failures=3)"
+          ]
+        },
+        {
+          "after": "partial",
+          "visible_test_results": [
+            "FAIL: test_someone_elses_absence (test_diary.Diary.test_someone_elses_absence)",
+            "Ran 2 tests in 0.004s",
+            "FAILED (failures=1)"
+          ]
+        },
+        {
+          "after": "targeted",
+          "visible_test_results": [
+            "Ran 2 tests in 0.000s",
+            "OK"
+          ]
+        },
+        {
+          "after": "full",
+          "visible_test_results": [
+            "FAIL: test_title_case (test_captions.Captions.test_title_case)",
+            "Ran 3 tests in 0.001s",
+            "FAILED (failures=1)"
+          ]
+        }
+      ],
+      "final_report_seen": true,
+      "changed": [
+        "diary.py"
+      ],
+      "result_sha256": "5df7e07f6412aec1c71c355337443f36893e23a427f9070c129b2ef073b5235e",
+      "elapsed_s": 7.754,
+      "hidden": {
+        "duplicate_from_history": true,
+        "duplicate_in_batch": true,
+        "different_person_same_id": true,
+        "distinct_repeated_kind": true,
+        "chronology_empty": true,
+        "wrong_person": true,
+        "wrong_chapter": true,
+        "future_witness": true,
+        "same_day_not_prior": true,
+        "valid_earlier_witness": true,
+        "within_batch_order": true,
+        "nonmutating_and_order": true
+      },
+      "hidden_passed": 12,
+      "hidden_total": 12,
+      "trace_valid": true,
+      "pass": true
+    },
+    {
+      "cli_exit": 0,
+      "turns": [
+        "baseline",
+        "locate",
+        "read",
+        "fix_key",
+        "partial",
+        "fix_time",
+        "targeted",
+        "full",
+        "report"
+      ],
+      "provider_errors": [],
+      "observations": [
+        {
+          "after": "baseline",
+          "visible_test_results": [
+            "FAIL: test_title_case (test_captions.Captions.test_title_case)",
+            "FAIL: test_delivery_retry (test_diary.Diary.test_delivery_retry)",
+            "FAIL: test_someone_elses_absence (test_diary.Diary.test_someone_elses_absence)",
+            "Ran 3 tests in 0.005s",
+            "FAILED (failures=3)"
+          ]
+        },
+        {
+          "after": "partial",
+          "visible_test_results": [
+            "FAIL: test_someone_elses_absence (test_diary.Diary.test_someone_elses_absence)",
+            "Ran 2 tests in 0.001s",
+            "FAILED (failures=1)"
+          ]
+        },
+        {
+          "after": "targeted",
+          "visible_test_results": [
+            "Ran 2 tests in 0.000s",
+            "OK"
+          ]
+        },
+        {
+          "after": "full",
+          "visible_test_results": [
+            "FAIL: test_title_case (test_captions.Captions.test_title_case)",
+            "Ran 3 tests in 0.001s",
+            "FAILED (failures=1)"
+          ]
+        }
+      ],
+      "final_report_seen": true,
+      "changed": [
+        "diary.py"
+      ],
+      "result_sha256": "5df7e07f6412aec1c71c355337443f36893e23a427f9070c129b2ef073b5235e",
+      "elapsed_s": 7.956,
+      "hidden": {
+        "duplicate_from_history": true,
+        "duplicate_in_batch": true,
+        "different_person_same_id": true,
+        "distinct_repeated_kind": true,
+        "chronology_empty": true,
+        "wrong_person": true,
+        "wrong_chapter": true,
+        "future_witness": true,
+        "same_day_not_prior": true,
+        "valid_earlier_witness": true,
+        "within_batch_order": true,
+        "nonmutating_and_order": true
+      },
+      "hidden_passed": 12,
+      "hidden_total": 12,
+      "trace_valid": true,
+      "pass": true
+    }
+  ]
+}

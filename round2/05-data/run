@@ -1,0 +1,14 @@
+#!/bin/bash
+set -euo pipefail
+here="$(cd -- "$(dirname -- "$0")" && pwd -P)"
+: "${JOUZU_INSTALL_ROOT:?Set JOUZU_INSTALL_ROOT to an npm prefix containing node_modules/jouzu}"
+root="$(cd -- "$JOUZU_INSTALL_ROOT" && pwd -P)"
+node="$(readlink -f "$(command -v node)")"
+# The mock/grader use the private network namespace and are not mounted in the
+# inner Jouzu sandbox. Only its temporary workspace is writable by the CLI.
+exec unshare -Urn /usr/bin/python3 -c '
+import fcntl, os, socket, struct, sys
+with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+    fcntl.ioctl(s, 0x8914, struct.pack("16sH14x", b"lo", 1))
+os.execv(sys.argv[1], sys.argv[1:])
+' /usr/bin/python3 "$here/probe.py" "$root" "$node" "${1:-3}"

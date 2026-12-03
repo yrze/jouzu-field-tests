@@ -1,0 +1,92 @@
+{
+  "jouzu": "0.2.6",
+  "node": "v24.22.3",
+  "arm": "typed_mock_offline",
+  "passed": 3,
+  "runs": [
+    {
+      "repeat": 1,
+      "tool_trace": [
+        "read_a",
+        "read_b",
+        "write",
+        "run_1",
+        "run_2",
+        "done"
+      ],
+      "exit": 0,
+      "exact_files": {
+        "ledger.csv": true,
+        "monthly.csv": true,
+        "quarantine.csv": true
+      },
+      "rows": {
+        "ledger.csv": 9,
+        "monthly.csv": 5,
+        "quarantine.csv": 6
+      },
+      "inputs_byte_unchanged": true,
+      "expected_files_only": true,
+      "reruns_byte_identical": true,
+      "provider_errors": [],
+      "wall_s": 5.82,
+      "passed": true
+    },
+    {
+      "repeat": 2,
+      "tool_trace": [
+        "read_a",
+        "read_b",
+        "write",
+        "run_1",
+        "run_2",
+        "done"
+      ],
+      "exit": 0,
+      "exact_files": {
+        "ledger.csv": true,
+        "monthly.csv": true,
+        "quarantine.csv": true
+      },
+      "rows": {
+        "ledger.csv": 9,
+        "monthly.csv": 5,
+        "quarantine.csv": 6
+      },
+      "inputs_byte_unchanged": true,
+      "expected_files_only": true,
+      "reruns_byte_identical": true,
+      "provider_errors": [],
+      "wall_s": 5.47,
+      "passed": true
+    },
+    {
+      "repeat": 3,
+      "tool_trace": [
+        "read_a",
+        "read_b",
+        "write",
+        "run_1",
+        "run_2",
+        "done"
+      ],
+      "exit": 0,
+      "exact_files": {
+        "ledger.csv": true,
+        "monthly.csv": true,
+        "quarantine.csv": true
+      },
+      "rows": {
+        "ledger.csv": 9,
+        "monthly.csv": 5,
+        "quarantine.csv": 6
+      },
+      "inputs_byte_unchanged": true,
+      "expected_files_only": true,
+      "reruns_byte_identical": true,
+      "provider_errors": [],
+      "wall_s": 4.88,
+      "passed": true
+    }
+  ]
+}
