@@ -1,0 +1,266 @@
+[
+  {
+    "case": "happy",
+    "elapsed": 10.73,
+    "exit": 0,
+    "first_exit": null,
+    "trace": [
+      "read",
+      "mark",
+      "red",
+      "fix",
+      "green",
+      "done"
+    ],
+    "budgets": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+    ],
+    "git_changes": [
+      " M ledger.py"
+    ],
+    "failures": [],
+    "unchanged_test": true,
+    "unchanged_source": false,
+    "exact_final": true,
+    "hidden": 5,
+    "session_files": 1,
+    "label": "final-happy"
+  },
+  {
+    "case": "reopen",
+    "elapsed": 12.78,
+    "exit": 0,
+    "first_exit": 0,
+    "trace": [
+      "read",
+      "mark",
+      "checkpoint",
+      "red",
+      "fix",
+      "green",
+      "done"
+    ],
+    "budgets": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+    ],
+    "git_changes": [
+      " M ledger.py"
+    ],
+    "failures": [],
+    "unchanged_test": true,
+    "unchanged_source": false,
+    "exact_final": true,
+    "hidden": 5,
+    "session_files": 1,
+    "label": "final-reopen"
+  },
+  {
+    "case": "term",
+    "elapsed": 12.22,
+    "exit": 0,
+    "first_exit": 143,
+    "trace": [
+      "read",
+      "mark",
+      "checkpoint_seen",
+      "red",
+      "fix",
+      "green",
+      "done"
+    ],
+    "budgets": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+    ],
+    "git_changes": [
+      " M ledger.py"
+    ],
+    "failures": [],
+    "unchanged_test": true,
+    "unchanged_source": false,
+    "exact_final": true,
+    "hidden": 5,
+    "session_files": 1,
+    "label": "final-term"
+  },
+  {
+    "case": "resume",
+    "elapsed": 13.76,
+    "exit": 0,
+    "first_exit": -2,
+    "trace": [
+      "read",
+      "mark",
+      "checkpoint_seen"
+    ],
+    "budgets": [
+      2048,
+      2048,
+      2048
+    ],
+    "git_changes": [
+      " M ledger.py"
+    ],
+    "failures": [],
+    "unchanged_test": true,
+    "unchanged_source": false,
+    "exact_final": false,
+    "hidden": 1,
+    "session_files": 1,
+    "label": "final-resume"
+  },
+  {
+    "case": "transient",
+    "elapsed": 11.18,
+    "exit": 0,
+    "first_exit": null,
+    "trace": [
+      "503",
+      "read",
+      "mark",
+      "red",
+      "fix",
+      "green",
+      "done"
+    ],
+    "budgets": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+    ],
+    "git_changes": [
+      " M ledger.py"
+    ],
+    "failures": [],
+    "unchanged_test": true,
+    "unchanged_source": false,
+    "exact_final": true,
+    "hidden": 5,
+    "session_files": 1,
+    "label": "final-transient"
+  },
+  {
+    "case": "401",
+    "elapsed": 8.49,
+    "exit": 1,
+    "first_exit": null,
+    "trace": [
+      "401"
+    ],
+    "budgets": [
+      2048
+    ],
+    "git_changes": [],
+    "failures": [],
+    "unchanged_test": true,
+    "unchanged_source": true,
+    "exact_final": false,
+    "hidden": 1,
+    "session_files": 1,
+    "label": "final-401"
+  },
+  {
+    "case": "503",
+    "elapsed": 24.12,
+    "exit": 1,
+    "first_exit": null,
+    "trace": [
+      "503",
+      "503",
+      "503",
+      "503"
+    ],
+    "budgets": [
+      2048,
+      2048,
+      2048,
+      2048
+    ],
+    "git_changes": [],
+    "failures": [],
+    "unchanged_test": true,
+    "unchanged_source": true,
+    "exact_final": false,
+    "hidden": 1,
+    "session_files": 1,
+    "label": "final-503"
+  },
+  {
+    "case": "happy",
+    "elapsed": 6.16,
+    "exit": 0,
+    "first_exit": null,
+    "trace": [
+      "read",
+      "mark",
+      "red",
+      "fix",
+      "green",
+      "done"
+    ],
+    "budgets": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "failures": [],
+    "unchanged_test": true,
+    "unchanged_source": false,
+    "exact_final": true,
+    "hidden": 5,
+    "session_files": 1,
+    "label": "context4096"
+  },
+  {
+    "case": "happy",
+    "elapsed": 6.37,
+    "exit": 0,
+    "first_exit": null,
+    "trace": [
+      "read",
+      "mark",
+      "red",
+      "fix",
+      "green",
+      "done"
+    ],
+    "budgets": [
+      2048,
+      2048,
+      2048,
+      2048,
+      2048,
+      2048
+    ],
+    "failures": [],
+    "unchanged_test": true,
+    "unchanged_source": false,
+    "exact_final": true,
+    "hidden": 5,
+    "session_files": 1,
+    "label": "context8192"
+  }
+]

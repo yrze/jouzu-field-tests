@@ -1,0 +1,16 @@
+#!/bin/bash
+set -eu
+d="$(cd -- "$(dirname "$0")" && pwd -P)"
+base="$(dirname "$d")"
+runtime="$(dirname -- "$(dirname -- "$(command -v node)")")"
+exec unshare -Urn /usr/bin/python3 -c '
+import socket,fcntl,struct,os,sys
+s=socket.socket(socket.AF_INET,socket.SOCK_DGRAM)
+fcntl.ioctl(s,0x8914,struct.pack("16sH14x",b"lo",1))
+s.close()
+os.execvp(sys.argv[1],sys.argv[1:])' \
+bwrap --unshare-pid --unshare-ipc --unshare-uts --die-with-parent --new-session --clearenv \
+ --ro-bind /usr /usr --ro-bind-try /lib /lib --ro-bind-try /lib64 /lib64 --ro-bind "$runtime" /node \
+ --ro-bind "${JOUZU_INSTALL_ROOT:-$base/app}" /app --ro-bind "$d" /bench --tmpfs /case --tmpfs /tmp --proc /proc --dev /dev \
+ --setenv FIXTURE_CONTEXT "${FIXTURE_CONTEXT:-16384}" --setenv PATH /app/bin:/node/bin:/usr/bin --setenv TERM xterm-256color --chdir /case \
+ /usr/bin/python3 /bench/probe.py "$@"

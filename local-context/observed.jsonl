@@ -1,0 +1,2 @@
+{"context": 4096, "configuredMaxTokens": 480, "wireCaps": [1], "exit": 1, "stdout": "", "stderr": "Print continuation is paused: a provider request failed (Response was truncated before completion.)"}
+{"context": 8192, "configuredMaxTokens": 480, "wireCaps": [480], "exit": 0, "stdout": "OK", "stderr": ""}
